@@ -71,3 +71,4 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   .tile > div { padding: 26px 26px 30px; }
   .tile > div + div::before { left: 24px; right: 24px; top: -1.5px; bottom: auto; width: auto; height: 3px; }
 }
+.doc .button { display: inline-block; padding: 14px 24px; border-radius: 14px; background: #b3261a; color: #fff; font-weight: 700; text-decoration: none; }
